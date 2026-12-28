@@ -1,0 +1,377 @@
+[
+  {
+    "name": "HP_DATASET_Doc.pdf",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/9606ba34-7930-4eed-9b28-53cc8af3011e/download/hp_dataset_doc.pdf",
+    "bytes": 127314
+  },
+  {
+    "name": "HP_DATASET_OVERVIEW.xlsx",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/b4089524-e709-4fdc-a746-ecb0c61ce97c/download/hp_dataset_overview.xlsx",
+    "bytes": 17098
+  },
+  {
+    "name": "AKG K1000 (DSO 12R1 2 1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/89415b14-dab2-4083-a155-e47c03d98536/download/akg-k1000-dso-12r1-2-1.zip",
+    "bytes": 5367879
+  },
+  {
+    "name": "AKG_N20_NC(DIC_16R0_2_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/6e5887f9-a9de-4d63-9b2e-4e6730a4e836/download/akg_n20_ncdic_16r0_2_anc_1.zip",
+    "bytes": 53662035
+  },
+  {
+    "name": "AKG_N60_NC_Wireless_(DSC_32R0_2_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/c54f6b81-fba3-4939-a779-2ba8e4da2ba2/download/akg_n60_nc_wireless_dsc_32r0_2_anc_1.zip",
+    "bytes": 53609848
+  },
+  {
+    "name": "AKG_N60_NC_Wireless_(DSC_32R0_2_ANC_2).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/c5b8ecc9-1514-4ad6-b936-b2161fc47ae3/download/akg_n60_nc_wireless_dsc_32r0_2_anc_2.zip",
+    "bytes": 53541118
+  },
+  {
+    "name": "AKG_N90Q_(DCC_32R0_2_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/33ba62c2-43a9-4dda-a252-e72e08fde2f8/download/akg_n90q_dcc_32r0_2_anc_1.zip",
+    "bytes": 53559076
+  },
+  {
+    "name": "Apple_AirPods_Pro_(DIC_NNRN_ANC).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/8cf17942-d6b1-471b-b073-86ca6ddc00cd/download/apple_airpods_pro_dic_nnrn_anc.zip",
+    "bytes": 80496659
+  },
+  {
+    "name": "Apple_AirPodsMax_(DCC_NNRN_ANC).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/74d38dc9-5a7b-4b22-836c-e28102c0e267/download/apple_airpodsmax_dcc_nnrn_anc.zip",
+    "bytes": 80240728
+  },
+  {
+    "name": "Beyerdynamic_DT880_PRO_(DCO_25R1_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/a1bc6f70-46f9-4d19-9199-ef9f490f7113/download/beyerdynamic_dt880_pro_dco_25r1_2_1.zip",
+    "bytes": 26832336
+  },
+  {
+    "name": "Beyerdynamic_T1_(DCO_06R2_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/332e803b-1d32-48a4-a091-28fd679f8413/download/beyerdynamic_t1_dco_06r2_2_1.zip",
+    "bytes": 26828344
+  },
+  {
+    "name": "Bose NC700 (DCC NNRN 2 ANC 1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/2498b00d-84e0-466a-8c4a-1712ea50e63b/download/bose-nc700-dcc-nnrn-2-anc-1.zip",
+    "bytes": 53506942
+  },
+  {
+    "name": "Bose QC20 (DIC NNRN 2 ANC 2).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/5ab8c07f-4fb9-4047-a7cb-4a1ce94e7d45/download/bose-qc20-dic-nnrn-2-anc-2.zip",
+    "bytes": 53619404
+  },
+  {
+    "name": "Bose QC45_(DCC_32R0_2_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/fab9b40d-2c99-465e-886d-c199bd6e8fdd/download/bose-qc45_dcc_32r0_2_anc_1.zip",
+    "bytes": 80159706
+  },
+  {
+    "name": "Bose_NC_700_(DCC_NNRN_2_ANC_2).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/4669b2d9-e6e1-4ab8-be91-3741adbeacc8/download/bose_nc_700_dcc_nnrn_2_anc_2.zip",
+    "bytes": 53361890
+  },
+  {
+    "name": "Bose_QC20_(DIC_NNRN_2_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/df88db58-bd58-4486-8d74-4370185d5c32/download/bose_qc20_dic_nnrn_2_anc_1.zip",
+    "bytes": 53646666
+  },
+  {
+    "name": "Bose_QC20_(DIC_NNRN_2_ANC_3).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/389539e6-1bbd-4bea-81e0-fac79a2e73a6/download/bose_qc20_dic_nnrn_2_anc_3.zip",
+    "bytes": 59018545
+  },
+  {
+    "name": "Bose_QC20_(DIC_NNRN_2_ANC_4).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/c23d5aa5-efd5-4001-bd20-fcac44f03955/download/bose_qc20_dic_nnrn_2_anc_4.zip",
+    "bytes": 53673943
+  },
+  {
+    "name": "Bose_QC25_(DCC_NNRN_2_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/b6554385-8c97-4626-a516-5ebbaa3062f0/download/bose_qc25_dcc_nnrn_2_anc_1.zip",
+    "bytes": 53508915
+  },
+  {
+    "name": "Bose_QC35II_(DCC_32R0_2_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/ea7756bf-0e81-4990-91ff-7f7a3729fdbc/download/bose_qc35ii_dcc_32r0_2_anc_1.zip",
+    "bytes": 53444415
+  },
+  {
+    "name": "Dolby_Dimension_(DCC_NNRN_5_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/7a23ce8a-6e55-4da9-bc43-e720c1168da7/download/dolby_dimension_dcc_nnrn_5_anc_1.zip",
+    "bytes": 80498094
+  },
+  {
+    "name": "Hifiman_Edition_X_(MCG_25R0_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/556fc9b3-2d7d-4d7d-a7c3-9fab8fee2c41/download/hifiman_edition_x_mcg_25r0_2_1.zip",
+    "bytes": 26845309
+  },
+  {
+    "name": "Honor In-Ear (DIC NNRN 2 1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/40c634d4-17ee-4102-9671-ea0d6d813c0f/download/honor-in-ear-dic-nnrn-2-1.zip",
+    "bytes": 26832563
+  },
+  {
+    "name": "Huawei_FreeBuds_Pro_(DIC_NNRN_2_ANC).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/34d4fda9-8540-4eab-afac-220354da314f/download/huawei_freebuds_pro_dic_nnrn_2_anc.zip",
+    "bytes": 80436079
+  },
+  {
+    "name": "JBL_E65_BTNC_(DCC_32R0_2_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/80f7c11d-d71b-4601-8eba-29b1dce178f7/download/jbl_e65_btnc_dcc_32r0_2_anc_1.zip",
+    "bytes": 53575775
+  },
+  {
+    "name": "KEMAR_HRTF_no_headphone.zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/a38c2450-e0d2-4b31-863d-c2019b78ccd2/download/kemar_hrtf_no_headphone.zip",
+    "bytes": 21425723
+  },
+  {
+    "name": "Razor_Timat_7.1_(DCC_32R0_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/3375a6ae-0e69-46bc-9049-abacec20eade/download/razor_timat_7.1_dcc_32r0_2_1.zip",
+    "bytes": 26814159
+  },
+  {
+    "name": "Sennheiser Momentum Wireless (DCC 28R0 2 ANC 2).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/f07930ee-7145-4658-b397-f775a5e3a50f/download/sennheiser-momentum-wireless-dcc-28r0-2-anc-2.zip",
+    "bytes": 53554551
+  },
+  {
+    "name": "Sennheiser Momentum Wireless (DCC 28R0 2 ANC 4).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/8d3b8fd6-b7c3-4d82-be01-fe3988906ea7/download/sennheiser-momentum-wireless-dcc-28r0-2-anc-4.zip",
+    "bytes": 53532167
+  },
+  {
+    "name": "Sennheiser_CXC700_(DIC_42R0_2_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/9d14e4f3-c2b7-4c6e-97bf-9bd9d0225692/download/sennheiser_cxc700_dic_42r0_2_anc_1.zip",
+    "bytes": 53613368
+  },
+  {
+    "name": "Sennheiser_CXC700_(DIC_42R0_2_ANC_2).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/6dae6e38-6906-4043-8549-030206feab2d/download/sennheiser_cxc700_dic_42r0_2_anc_2.zip",
+    "bytes": 53617024
+  },
+  {
+    "name": "Sennheiser_HD25_(DSC_70R0_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/3af8a23b-207c-45f9-8f14-abc51475e470/download/sennheiser_hd25_dsc_70r0_2_1.zip",
+    "bytes": 26759252
+  },
+  {
+    "name": "Sennheiser_HD25_(DSC_70R0_2_2).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/75f89e4c-7146-4117-9594-a5bbeca8dde8/download/sennheiser_hd25_dsc_70r0_2_2.zip",
+    "bytes": 26811324
+  },
+  {
+    "name": "Sennheiser_HD25_(DSC_70R0_2_3).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/6e2cca2c-f320-4b1f-bb7e-90a394914207/download/sennheiser_hd25_dsc_70r0_2_3.zip",
+    "bytes": 26802998
+  },
+  {
+    "name": "Sennheiser_HD25_(DSC_70R0_2_4).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/c15d5769-9f1d-43d2-b958-4df7f3fc6d95/download/sennheiser_hd25_dsc_70r0_2_4.zip",
+    "bytes": 26805186
+  },
+  {
+    "name": "Sennheiser_HD25_(DSC_70R0_2_5).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/5e63f253-6637-4a0f-a3cc-c276b7ccd195/download/sennheiser_hd25_dsc_70r0_2_5.zip",
+    "bytes": 26813262
+  },
+  {
+    "name": "Sennheiser_HD25_(DSC_70R0_2_6).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/18550668-8cca-4854-8324-c4f9ce651cfa/download/sennheiser_hd25_dsc_70r0_2_6.zip",
+    "bytes": 26810677
+  },
+  {
+    "name": "Sennheiser_HD25_(DSC_70R0_2_7).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/a52b53cf-c7bb-4a3d-bf68-46855b7dd4fc/download/sennheiser_hd25_dsc_70r0_2_7.zip",
+    "bytes": 26798955
+  },
+  {
+    "name": "Sennheiser_HD25_(DSC_70R0_2_8).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/2254d55a-3c5d-4a5d-90a1-1692e4d3fdca/download/sennheiser_hd25_dsc_70r0_2_8.zip",
+    "bytes": 26795408
+  },
+  {
+    "name": "Sennheiser_HE-1.zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/1f6538bc-db9e-4e05-ae7c-6e9fd984716e/download/sennheiser_he-1.zip",
+    "bytes": 26822408
+  },
+  {
+    "name": "Sennheiser_HMDC-372_(DCO_03R2_2_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/5a413730-7da8-4dac-80d8-0575a1cb4a9c/download/sennheiser_hmdc-372_dco_03r2_2_anc_1.zip",
+    "bytes": 53527609
+  },
+  {
+    "name": "Sennheiser_HD280_Pro_(DCC_64R0_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/f45193be-5f71-42dc-b14a-c8656c77531b/download/sennheiser_hd280_pro_dcc_64r0_2_1.zip",
+    "bytes": 26804136
+  },
+  {
+    "name": "Sennheiser_HD650_(DCO_03R2_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/15cfa78b-2c39-40a8-a7b0-9529c3e5ef69/download/sennheiser_hd650_dco_03r2_2_1.zip",
+    "bytes": 26835454
+  },
+  {
+    "name": "Sennheiser_HD650_(DCO_03R2_2_2).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/e24d5f10-e0b8-4a65-a282-83358a267435/download/sennheiser_hd650_dco_03r2_2_2.zip",
+    "bytes": 26845465
+  },
+  {
+    "name": "Sennheiser_HD700_(DCC_03R2_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/75da7305-b5a8-460b-9dd4-00d2cc9f8901/download/sennheiser_hd700_dcc_03r2_2_1.zip",
+    "bytes": 26836666
+  },
+  {
+    "name": "Sennheiser_HD800_(DCO_03R2_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/e52ed444-9f1d-4ae5-9455-aa8f8cb11157/download/sennheiser_hd800_dco_03r2_2_1.zip",
+    "bytes": 26813484
+  },
+  {
+    "name": "Sennheiser_HD800_(DCO_03R2_2_2).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/58718f91-bea0-4fa3-9d2e-a3af8b580d82/download/sennheiser_hd800_dco_03r2_2_2.zip",
+    "bytes": 26818475
+  },
+  {
+    "name": "Sennheiser_HD800_(DCO_03R2_2_3).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/f08c84b6-bf51-4f54-b650-71fd562e310e/download/sennheiser_hd800_dco_03r2_2_3.zip",
+    "bytes": 26782444
+  },
+  {
+    "name": "Sennheiser_IE_800_(DIC_16R0_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/6cf84d4b-6466-4c84-bc87-e6142ce279d7/download/sennheiser_ie_800_dic_16r0_2_1.zip",
+    "bytes": 26834340
+  },
+  {
+    "name": "Sennheiser_IE_800_(DIC_16R0_2_3).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/bee14993-f01a-4265-aa40-0a89d5e47c50/download/sennheiser_ie_800_dic_16r0_2_3.zip",
+    "bytes": 26826832
+  },
+  {
+    "name": "Sennheiser_Momentum_Ivory_(DCC_18R0_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/6f2bef23-7908-42e8-9dad-127e076d6339/download/sennheiser_momentum_ivory_dcc_18r0_2_1.zip",
+    "bytes": 26801127
+  },
+  {
+    "name": "Sennheiser_Momentum_On_Ear_(DSC_18R0_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/46daaf53-bcc2-47c2-b420-5b85978c8d99/download/sennheiser_momentum_on_ear_dsc_18r0_2_1.zip",
+    "bytes": 26783522
+  },
+  {
+    "name": "Sennheiser_Momentum_On_Ear_(DSC_18R0_2_2).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/fdbe41da-f8b7-49b0-b4ea-3798221b4131/download/sennheiser_momentum_on_ear_dsc_18r0_2_2.zip",
+    "bytes": 26787175
+  },
+  {
+    "name": "Sennheiser_Momentum_On_Ear_(DSC_18R0_2_3).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/c5ef0574-5325-4e51-8810-127c1c180118/download/sennheiser_momentum_on_ear_dsc_18r0_2_3.zip",
+    "bytes": 26782920
+  },
+  {
+    "name": "Sennheiser_Momentum_On_Ear_(DSC_18R0_2_3).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/34d40497-211c-4664-b035-b779e8a93b93/download/sennheiser_momentum_on_ear_dsc_18r0_2_3.zip",
+    "bytes": 26782920
+  },
+  {
+    "name": "Sennheiser_Momentum_On_Ear_(DSC_18R0_2_4).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/1585b506-86f1-48cd-998e-82e462938446/download/sennheiser_momentum_on_ear_dsc_18r0_2_4.zip",
+    "bytes": 26784980
+  },
+  {
+    "name": "Sennheiser_Momentum_On_Ear_(DSC_18R0_2_5).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/f4967cf3-b249-4662-a660-5e3b68f095b5/download/sennheiser_momentum_on_ear_dsc_18r0_2_5.zip",
+    "bytes": 26789562
+  },
+  {
+    "name": "Sennheiser_Momentum_On_Ear_(DSC_18R0_2_7).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/71a4e863-9fd2-4de7-8b3b-bba7e8b843f2/download/sennheiser_momentum_on_ear_dsc_18r0_2_7.zip",
+    "bytes": 26789109
+  },
+  {
+    "name": "Sennheiser_Momentum_On_Ear_(DSC_18R0_2_10).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/1b08ba9d-1a61-4610-954a-6fdb93d1a4e1/download/sennheiser_momentum_on_ear_dsc_18r0_2_10.zip",
+    "bytes": 26817864
+  },
+  {
+    "name": "Sennheiser_Momentum_On_Ear_(DSC_18R0_2_11).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/f50bca13-b27c-40a4-a42b-2f4cc8b55f26/download/sennheiser_momentum_on_ear_dsc_18r0_2_11.zip",
+    "bytes": 32191118
+  },
+  {
+    "name": "Sennheiser_Momentum_On_Ear_(DSC_18R0_2_12).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/7301f75f-ec8b-43f1-8d09-657fe44126b3/download/sennheiser_momentum_on_ear_dsc_18r0_2_12.zip",
+    "bytes": 26824569
+  },
+  {
+    "name": "Sennheiser_Momentum_On_Ear_(DSC_18R0_2_12).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/f98159a4-24fa-46ad-8037-4a5d2a36f3c2/download/sennheiser_momentum_on_ear_dsc_18r0_2_12.zip",
+    "bytes": 26824569
+  },
+  {
+    "name": "Sennheiser_Momentum_On_Ear_(DSC_18R0_2_13).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/8fa4af29-02d8-4fbc-b09c-052729a9e465/download/sennheiser_momentum_on_ear_dsc_18r0_2_13.zip",
+    "bytes": 26825235
+  },
+  {
+    "name": "Sennheiser_Momentum_OnEar_(DSC_18R0_2_8).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/e01fd878-50b7-4075-8534-b74c4c4dcc5d/download/sennheiser_momentum_onear_dsc_18r0_2_8.zip",
+    "bytes": 26808989
+  },
+  {
+    "name": "Sennheiser_Momentum_OnEar_(DSC_18R0_2_9).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/bcc6c12c-a0fb-472d-b258-bbd0a6ba81cf/download/sennheiser_momentum_onear_dsc_18r0_2_9.zip",
+    "bytes": 26815393
+  },
+  {
+    "name": "Sennheiser_Momentum_Wireless_(DCC_28R0_2_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/16d27077-b7c1-49f9-893d-1e54170b230b/download/sennheiser_momentum_wireless_dcc_28r0_2_anc_1.zip",
+    "bytes": 53547699
+  },
+  {
+    "name": "Sennheiser_Momentum_Wireless_(DCC_28R0_2_ANC_2).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/bfd9d926-8aac-453b-9b63-cb0f676d0996/download/sennheiser_momentum_wireless_dcc_28r0_2_anc_2.zip",
+    "bytes": 26827986
+  },
+  {
+    "name": "Sennheiser_Momentum_Wireless_(DCC_28R0_2_ANC_3).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/511d3446-e66f-45d3-b6dc-4739e9b929ab/download/sennheiser_momentum_wireless_dcc_28r0_2_anc_3.zip",
+    "bytes": 53556165
+  },
+  {
+    "name": "Shure KSE1500 (EIC NNRN 2 1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/6ce8a329-89e1-41c5-9d7d-1a6a63bb04da/download/shure-kse1500-eic-nnrn-2-1.zip",
+    "bytes": 26844871
+  },
+  {
+    "name": "Sony_WH-1000X_M3_(DCC_47R0_2_ANC_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/de7ced95-7de2-4e84-bd48-6ab3c952b027/download/sony_wh-1000x_m3_dcc_47r0_2_anc_1.zip",
+    "bytes": 53469772
+  },
+  {
+    "name": "Stax SR-003MK2 (EIO 36R4 2 1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/c8adad23-df52-46c9-9812-658a019bf528/download/stax-sr-003mk2-eio-36r4-2-1.zip",
+    "bytes": 26839656
+  },
+  {
+    "name": "Stax_SR-L700_(ECO_145R3_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/c3da275c-298d-4995-b63c-cbcfd1dac99f/download/stax_sr-l700_eco_145r3_2_1.zip",
+    "bytes": 26834817
+  },
+  {
+    "name": "Teac HP-11 (DCC 32R0 5 1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/61e54841-dd0e-415a-9c13-1662db4978f9/download/teac-hp-11-dcc-32r0-5-1.zip",
+    "bytes": 26829330
+  },
+  {
+    "name": "TurkishAirlines_(DSO_NNRN_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/22ade81e-651b-47c0-be2b-8eb1797b766f/download/turkishairlines_dso_nnrn_2_1.zip",
+    "bytes": 26839108
+  },
+  {
+    "name": "TurkishAirlines_InEar_(DIC_NNRN_2_1).zip",
+    "url": "https://data.uni-hannover.de/dataset/b34a93ab-8a90-4c98-8246-d0dfd7a1d995/resource/d3394196-6148-4aa1-b0e7-cdd926dfe170/download/turkishairlines_inear_dic_nnrn_2_1.zip",
+    "bytes": 26840819
+  }
+]

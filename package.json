@@ -1,0 +1,42 @@
+{
+  "name": "audition",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev",
+    "build": "tsc --noEmit && vp build",
+    "preview": "vp preview",
+    "check": "vp check && vp test run",
+    "lint": "vp lint",
+    "fmt": "vp fmt",
+    "test": "vp test run",
+    "check:python": "uv run ruff check && uv run ruff format --check && uv run ty check && uv run python -m measurements.generate --check",
+    "filters": "uv run python -m measurements.generate",
+    "test:audio": "node tests/audio.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright-core": "^1.66.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vite-plus": "1.12.0"
+  },
+  "overrides": {
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": "^22.18.0 || ^24.11.0 || >=26"
+  }
+}

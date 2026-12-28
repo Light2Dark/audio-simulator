@@ -1,0 +1,753 @@
+{
+  "sampleRate": 48000,
+  "taps": 8193,
+  "monoCount": 73,
+  "tuningFiles": [
+    "Kuulokenurkka/Bose QuietComfort Ultra (ANC on).csv",
+    "Kuulokenurkka/Sennheiser Momentum 4 Wireless.csv",
+    "Kuulokenurkka/Sony WH-1000XM6.csv",
+    "Super Review/Sony WH-1000XM5.csv",
+    "Super Review/Sony WH-1000XM6.csv",
+    "rtings/Apple AirPods Max.csv",
+    "rtings/Apple AirPods Pro2.csv",
+    "rtings/Bose Noise Cancelling Headphones 700.csv",
+    "rtings/Bose QuietComfort 45.csv",
+    "rtings/Bose QuietComfort Ultra Headphones.csv",
+    "rtings/Sennheiser Momentum 4 Wireless.csv",
+    "rtings/Sony WH-1000XM5.csv"
+  ],
+  "models": {
+    "max": {
+      "name": "AirPods Max",
+      "tuningConfidence": "measured",
+      "isolationConfidence": "measured",
+      "modes": [
+        "off",
+        "anc",
+        "aware"
+      ],
+      "tuningFile": "rtings/Apple AirPods Max.csv",
+      "isolation": {
+        "off": "Apple_AirPodsMAX_(DCC_NNRN_2_ANC_1)_ANCOFF_Measurement1.mat",
+        "anc": "Apple_AirPodsMAX_(DCC_NNRN_2_ANC_1)_ANCON_Measurement1.mat",
+        "aware": "Apple_AirPodsMAX_(DCC_NNRN_2_ANC_1)_Transp_Measurement1.mat"
+      },
+      "source": "rtings",
+      "bridge": null
+    },
+    "bose": {
+      "name": "Bose 700",
+      "tuningConfidence": "measured",
+      "isolationConfidence": "measured",
+      "modes": [
+        "off",
+        "anc"
+      ],
+      "tuningFile": "rtings/Bose Noise Cancelling Headphones 700.csv",
+      "isolation": {
+        "off": "Bose700_(DCC_NNRN_2_ANC_1)_ANCOFF_Measurement1.mat",
+        "anc": "Bose700_(DCC_NNRN_2_ANC_1)_ANCON_Measurement1.mat"
+      },
+      "source": "rtings",
+      "bridge": null
+    },
+    "qc": {
+      "name": "Bose QC45",
+      "tuningConfidence": "measured",
+      "isolationConfidence": null,
+      "modes": [],
+      "tuningFile": "rtings/Bose QuietComfort 45.csv",
+      "isolation": {},
+      "source": "rtings",
+      "bridge": null
+    },
+    "ultra": {
+      "name": "Bose QC Ultra",
+      "tuningConfidence": "measured",
+      "isolationConfidence": null,
+      "modes": [],
+      "tuningFile": "rtings/Bose QuietComfort Ultra Headphones.csv",
+      "isolation": {},
+      "source": "rtings",
+      "bridge": null
+    },
+    "m4": {
+      "name": "Momentum 4",
+      "tuningConfidence": "measured",
+      "isolationConfidence": null,
+      "modes": [],
+      "tuningFile": "rtings/Sennheiser Momentum 4 Wireless.csv",
+      "isolation": {},
+      "source": "rtings",
+      "bridge": null
+    },
+    "pro": {
+      "name": "AirPods Pro 2",
+      "tuningConfidence": "measured",
+      "isolationConfidence": null,
+      "modes": [],
+      "tuningFile": "rtings/Apple AirPods Pro2.csv",
+      "isolation": {},
+      "source": "rtings",
+      "bridge": null
+    },
+    "xm5": {
+      "name": "Sony WH-1000XM5",
+      "tuningConfidence": "measured",
+      "isolationConfidence": null,
+      "modes": [],
+      "tuningFile": "rtings/Sony WH-1000XM5.csv",
+      "isolation": {},
+      "source": "rtings",
+      "bridge": null
+    },
+    "xm6": {
+      "name": "Sony WH-1000XM6",
+      "tuningConfidence": "estimated",
+      "isolationConfidence": null,
+      "modes": [],
+      "tuningFile": "Super Review/Sony WH-1000XM6.csv",
+      "isolation": {},
+      "source": "Super Review",
+      "bridge": "xm5"
+    },
+    "pro1": {
+      "name": "AirPods Pro (1st gen)",
+      "tuningConfidence": null,
+      "isolationConfidence": "measured",
+      "modes": [
+        "off",
+        "anc",
+        "aware"
+      ],
+      "tuningFile": null,
+      "isolation": {
+        "off": "Apple_AirPods_Pro_(DIC_NNRN_ANC)_ANCOFF_Measurement1.mat",
+        "anc": "Apple_AirPods_Pro_(DIC_NNRN_ANC)_ANCON_Measurement1.mat",
+        "aware": "Apple_AirPods_Pro_(DIC_NNRN_ANC)_TransparencyMode_Measurement1.mat"
+      },
+      "source": null,
+      "bridge": null
+    },
+    "xm3": {
+      "name": "Sony WH-1000XM3",
+      "tuningConfidence": null,
+      "isolationConfidence": "measured",
+      "modes": [
+        "off",
+        "anc"
+      ],
+      "tuningFile": null,
+      "isolation": {
+        "off": "Sony_WH-1000X_M3_(DCC_47R0_2_ANC_1)_ANCOFF_Measurement1.mat",
+        "anc": "Sony_WH-1000X_M3_(DCC_47R0_2_ANC_1)_ANCON_Measurement1.mat"
+      },
+      "source": null,
+      "bridge": null
+    },
+    "freebuds": {
+      "name": "Huawei FreeBuds Pro",
+      "tuningConfidence": null,
+      "isolationConfidence": "unverified",
+      "modes": [
+        "off",
+        "anc",
+        "aware"
+      ],
+      "tuningFile": null,
+      "isolation": {
+        "off": "FreebudsPro_(DIC_NNRN_2_ANC_1)_ANCOFF_Measurement1.mat",
+        "anc": "FreebudsPro_(DIC_NNRN_2_ANC_1)_ANCON_Measurement1.mat",
+        "aware": "FreebudsPro_(DIC_NNRN_2_ANC_1)_AwarenessMode_Measurement1.mat"
+      },
+      "source": null,
+      "bridge": null
+    },
+    "dimension": {
+      "name": "Dolby Dimension",
+      "tuningConfidence": null,
+      "isolationConfidence": "unverified",
+      "modes": [
+        "off",
+        "anc",
+        "aware"
+      ],
+      "tuningFile": null,
+      "isolation": {
+        "off": "DolbyDimension_(DCC_NNRN_5_ANC_1)_ANCOFF_Measurement1.mat",
+        "anc": "DolbyDimension_(DCC_NNRN_5_ANC_1)_ANCON_Measurement1.mat",
+        "aware": "DolbyDimension_(DCC_NNRN_5_ANC_1)_TP_Measurement1.mat"
+      },
+      "source": null,
+      "bridge": null
+    }
+  },
+  "playbackDevices": {
+    "max": "AirPods Max",
+    "bose": "Bose 700",
+    "qc": "Bose QC45",
+    "ultra": "Bose QC Ultra",
+    "m4": "Momentum 4",
+    "pro": "AirPods Pro 2",
+    "xm5": "Sony WH-1000XM5",
+    "xm6": "Sony WH-1000XM6"
+  },
+  "indices": {
+    "flat": 0,
+    "max-max": 1,
+    "max-bose": 2,
+    "max-qc": 3,
+    "max-ultra": 4,
+    "max-m4": 5,
+    "max-pro": 6,
+    "max-xm5": 7,
+    "max-xm6": 8,
+    "max-unknown": 9,
+    "bose-max": 10,
+    "bose-bose": 11,
+    "bose-qc": 12,
+    "bose-ultra": 13,
+    "bose-m4": 14,
+    "bose-pro": 15,
+    "bose-xm5": 16,
+    "bose-xm6": 17,
+    "bose-unknown": 18,
+    "qc-max": 19,
+    "qc-bose": 20,
+    "qc-qc": 21,
+    "qc-ultra": 22,
+    "qc-m4": 23,
+    "qc-pro": 24,
+    "qc-xm5": 25,
+    "qc-xm6": 26,
+    "qc-unknown": 27,
+    "ultra-max": 28,
+    "ultra-bose": 29,
+    "ultra-qc": 30,
+    "ultra-ultra": 31,
+    "ultra-m4": 32,
+    "ultra-pro": 33,
+    "ultra-xm5": 34,
+    "ultra-xm6": 35,
+    "ultra-unknown": 36,
+    "m4-max": 37,
+    "m4-bose": 38,
+    "m4-qc": 39,
+    "m4-ultra": 40,
+    "m4-m4": 41,
+    "m4-pro": 42,
+    "m4-xm5": 43,
+    "m4-xm6": 44,
+    "m4-unknown": 45,
+    "pro-max": 46,
+    "pro-bose": 47,
+    "pro-qc": 48,
+    "pro-ultra": 49,
+    "pro-m4": 50,
+    "pro-pro": 51,
+    "pro-xm5": 52,
+    "pro-xm6": 53,
+    "pro-unknown": 54,
+    "xm5-max": 55,
+    "xm5-bose": 56,
+    "xm5-qc": 57,
+    "xm5-ultra": 58,
+    "xm5-m4": 59,
+    "xm5-pro": 60,
+    "xm5-xm5": 61,
+    "xm5-xm6": 62,
+    "xm5-unknown": 63,
+    "xm6-max": 64,
+    "xm6-bose": 65,
+    "xm6-qc": 66,
+    "xm6-ultra": 67,
+    "xm6-m4": 68,
+    "xm6-pro": 69,
+    "xm6-xm5": 70,
+    "xm6-xm6": 71,
+    "xm6-unknown": 72,
+    "max-off": 73,
+    "max-off-1": 75,
+    "max-off-2": 77,
+    "max-off-3": 79,
+    "max-off-4": 81,
+    "max-off-5": 83,
+    "max-anc": 85,
+    "max-anc-1": 87,
+    "max-anc-2": 89,
+    "max-anc-3": 91,
+    "max-anc-4": 93,
+    "max-anc-5": 95,
+    "max-aware": 97,
+    "max-aware-1": 99,
+    "max-aware-2": 101,
+    "max-aware-3": 103,
+    "max-aware-4": 105,
+    "max-aware-5": 107,
+    "bose-off": 109,
+    "bose-off-1": 111,
+    "bose-off-2": 113,
+    "bose-off-3": 115,
+    "bose-off-4": 117,
+    "bose-off-5": 119,
+    "bose-anc": 121,
+    "bose-anc-1": 123,
+    "bose-anc-2": 125,
+    "bose-anc-3": 127,
+    "bose-anc-4": 129,
+    "bose-anc-5": 131,
+    "pro1-off": 133,
+    "pro1-off-1": 135,
+    "pro1-off-2": 137,
+    "pro1-off-3": 139,
+    "pro1-off-4": 141,
+    "pro1-off-5": 143,
+    "pro1-anc": 145,
+    "pro1-anc-1": 147,
+    "pro1-anc-2": 149,
+    "pro1-anc-3": 151,
+    "pro1-anc-4": 153,
+    "pro1-anc-5": 155,
+    "pro1-aware": 157,
+    "pro1-aware-1": 159,
+    "pro1-aware-2": 161,
+    "pro1-aware-3": 163,
+    "pro1-aware-4": 165,
+    "pro1-aware-5": 167,
+    "xm3-off": 169,
+    "xm3-off-1": 171,
+    "xm3-off-2": 173,
+    "xm3-off-3": 175,
+    "xm3-off-4": 177,
+    "xm3-off-5": 179,
+    "xm3-anc": 181,
+    "xm3-anc-1": 183,
+    "xm3-anc-2": 185,
+    "xm3-anc-3": 187,
+    "xm3-anc-4": 189,
+    "xm3-anc-5": 191,
+    "freebuds-off": 193,
+    "freebuds-off-1": 195,
+    "freebuds-off-2": 197,
+    "freebuds-off-3": 199,
+    "freebuds-off-4": 201,
+    "freebuds-off-5": 203,
+    "freebuds-anc": 205,
+    "freebuds-anc-1": 207,
+    "freebuds-anc-2": 209,
+    "freebuds-anc-3": 211,
+    "freebuds-anc-4": 213,
+    "freebuds-anc-5": 215,
+    "freebuds-aware": 217,
+    "freebuds-aware-1": 219,
+    "freebuds-aware-2": 221,
+    "freebuds-aware-3": 223,
+    "freebuds-aware-4": 225,
+    "freebuds-aware-5": 227,
+    "dimension-off": 229,
+    "dimension-off-1": 231,
+    "dimension-off-2": 233,
+    "dimension-off-3": 235,
+    "dimension-off-4": 237,
+    "dimension-off-5": 239,
+    "dimension-anc": 241,
+    "dimension-anc-1": 243,
+    "dimension-anc-2": 245,
+    "dimension-anc-3": 247,
+    "dimension-anc-4": 249,
+    "dimension-anc-5": 251,
+    "dimension-aware": 253,
+    "dimension-aware-1": 255,
+    "dimension-aware-2": 257,
+    "dimension-aware-3": 259,
+    "dimension-aware-4": 261,
+    "dimension-aware-5": 263
+  },
+  "fitSampleHz": 125,
+  "fitLevels": {
+    "max-off": [
+      2.6,
+      2.8
+    ],
+    "max-off-1": [
+      0.6,
+      2.8
+    ],
+    "max-off-2": [
+      3.4,
+      3.2
+    ],
+    "max-off-3": [
+      3.0,
+      3.4
+    ],
+    "max-off-4": [
+      1.4,
+      2.7
+    ],
+    "max-off-5": [
+      2.6,
+      2.8
+    ],
+    "max-anc": [
+      -23.1,
+      -13.9
+    ],
+    "max-anc-1": [
+      -35.7,
+      -16.9
+    ],
+    "max-anc-2": [
+      -20.0,
+      -13.9
+    ],
+    "max-anc-3": [
+      -39.6,
+      -15.1
+    ],
+    "max-anc-4": [
+      -23.1,
+      -10.8
+    ],
+    "max-anc-5": [
+      -16.4,
+      -9.9
+    ],
+    "max-aware": [
+      -0.5,
+      -0.9
+    ],
+    "max-aware-1": [
+      -0.6,
+      -1.0
+    ],
+    "max-aware-2": [
+      -0.5,
+      0.2
+    ],
+    "max-aware-3": [
+      -0.5,
+      -0.9
+    ],
+    "max-aware-4": [
+      -0.7,
+      -1.1
+    ],
+    "max-aware-5": [
+      -0.5,
+      -0.6
+    ],
+    "bose-off": [
+      3.3,
+      2.8
+    ],
+    "bose-off-1": [
+      4.1,
+      3.9
+    ],
+    "bose-off-2": [
+      2.7,
+      3.5
+    ],
+    "bose-off-3": [
+      3.3,
+      2.8
+    ],
+    "bose-off-4": [
+      4.7,
+      2.4
+    ],
+    "bose-off-5": [
+      2.9,
+      2.4
+    ],
+    "bose-anc": [
+      -8.7,
+      -9.2
+    ],
+    "bose-anc-1": [
+      -6.8,
+      -7.1
+    ],
+    "bose-anc-2": [
+      -8.7,
+      -9.7
+    ],
+    "bose-anc-3": [
+      -4.6,
+      -9.2
+    ],
+    "bose-anc-4": [
+      -13.6,
+      -9.5
+    ],
+    "bose-anc-5": [
+      -16.7,
+      -8.9
+    ],
+    "pro1-off": [
+      1.0,
+      -0.4
+    ],
+    "pro1-off-1": [
+      -5.5,
+      -7.3
+    ],
+    "pro1-off-2": [
+      -2.2,
+      -5.1
+    ],
+    "pro1-off-3": [
+      1.2,
+      1.0
+    ],
+    "pro1-off-4": [
+      1.0,
+      -0.4
+    ],
+    "pro1-off-5": [
+      1.1,
+      1.0
+    ],
+    "pro1-anc": [
+      -29.5,
+      -9.6
+    ],
+    "pro1-anc-1": [
+      -31.2,
+      -16.3
+    ],
+    "pro1-anc-2": [
+      -30.4,
+      -10.6
+    ],
+    "pro1-anc-3": [
+      -25.3,
+      3.0
+    ],
+    "pro1-anc-4": [
+      -29.8,
+      0.8
+    ],
+    "pro1-anc-5": [
+      -25.0,
+      -10.0
+    ],
+    "pro1-aware": [
+      0.6,
+      0.7
+    ],
+    "pro1-aware-1": [
+      -0.1,
+      0.7
+    ],
+    "pro1-aware-2": [
+      0.8,
+      -2.5
+    ],
+    "pro1-aware-3": [
+      0.7,
+      1.0
+    ],
+    "pro1-aware-4": [
+      1.0,
+      1.2
+    ],
+    "pro1-aware-5": [
+      0.4,
+      -1.6
+    ],
+    "xm3-off": [
+      2.6,
+      2.4
+    ],
+    "xm3-off-1": [
+      2.5,
+      2.4
+    ],
+    "xm3-off-2": [
+      2.9,
+      2.5
+    ],
+    "xm3-off-3": [
+      2.7,
+      2.7
+    ],
+    "xm3-off-4": [
+      2.7,
+      2.4
+    ],
+    "xm3-off-5": [
+      2.1,
+      2.0
+    ],
+    "xm3-anc": [
+      -14.9,
+      -17.5
+    ],
+    "xm3-anc-1": [
+      -18.7,
+      -19.1
+    ],
+    "xm3-anc-2": [
+      -14.9,
+      -19.9
+    ],
+    "xm3-anc-3": [
+      -14.1,
+      -17.5
+    ],
+    "xm3-anc-4": [
+      -13.2,
+      -16.3
+    ],
+    "xm3-anc-5": [
+      -15.3,
+      -16.5
+    ],
+    "freebuds-off": [
+      -1.3,
+      -0.2
+    ],
+    "freebuds-off-1": [
+      -1.3,
+      -3.4
+    ],
+    "freebuds-off-2": [
+      0.3,
+      0.0
+    ],
+    "freebuds-off-3": [
+      0.5,
+      -0.7
+    ],
+    "freebuds-off-4": [
+      -7.8,
+      0.8
+    ],
+    "freebuds-off-5": [
+      -3.1,
+      -0.1
+    ],
+    "freebuds-anc": [
+      -1.6,
+      -2.0
+    ],
+    "freebuds-anc-1": [
+      0.7,
+      0.2
+    ],
+    "freebuds-anc-2": [
+      -1.5,
+      -0.1
+    ],
+    "freebuds-anc-3": [
+      -1.5,
+      -2.8
+    ],
+    "freebuds-anc-4": [
+      -7.8,
+      -2.8
+    ],
+    "freebuds-anc-5": [
+      -3.5,
+      -2.0
+    ],
+    "freebuds-aware": [
+      -2.6,
+      -2.0
+    ],
+    "freebuds-aware-1": [
+      -2.1,
+      -2.2
+    ],
+    "freebuds-aware-2": [
+      -3.5,
+      -2.2
+    ],
+    "freebuds-aware-3": [
+      -1.1,
+      -2.4
+    ],
+    "freebuds-aware-4": [
+      -2.8,
+      -0.1
+    ],
+    "freebuds-aware-5": [
+      -2.8,
+      -0.5
+    ],
+    "dimension-off": [
+      2.4,
+      2.7
+    ],
+    "dimension-off-1": [
+      2.1,
+      3.0
+    ],
+    "dimension-off-2": [
+      2.4,
+      2.1
+    ],
+    "dimension-off-3": [
+      2.1,
+      2.4
+    ],
+    "dimension-off-4": [
+      2.9,
+      2.7
+    ],
+    "dimension-off-5": [
+      2.4,
+      2.8
+    ],
+    "dimension-anc": [
+      -1.9,
+      -2.8
+    ],
+    "dimension-anc-1": [
+      -0.9,
+      -2.6
+    ],
+    "dimension-anc-2": [
+      -2.5,
+      -2.5
+    ],
+    "dimension-anc-3": [
+      -2.4,
+      -4.0
+    ],
+    "dimension-anc-4": [
+      -1.9,
+      -3.9
+    ],
+    "dimension-anc-5": [
+      -1.1,
+      -2.6
+    ],
+    "dimension-aware": [
+      2.4,
+      2.2
+    ],
+    "dimension-aware-1": [
+      2.4,
+      2.6
+    ],
+    "dimension-aware-2": [
+      2.4,
+      2.6
+    ],
+    "dimension-aware-3": [
+      2.4,
+      2.0
+    ],
+    "dimension-aware-4": [
+      2.5,
+      2.2
+    ],
+    "dimension-aware-5": [
+      2.0,
+      1.9
+    ]
+  }
+}

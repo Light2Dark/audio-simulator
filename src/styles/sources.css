@@ -1,0 +1,354 @@
+.docs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 56px;
+}
+.docs-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 42px;
+  border: 0;
+  border-radius: var(--radius-panel);
+  background: radial-gradient(ellipse at 82% 36%, #382163, transparent 48%), var(--color-hero);
+  color: white;
+}
+.docs-hero > div:first-child {
+  max-width: 720px;
+}
+.docs-hero h1 {
+  margin: 10px 0 14px;
+  font-size: clamp(34px, 5vw, 54px);
+  line-height: 1.02;
+  letter-spacing: -2.2px;
+  font-weight: 850;
+}
+.docs-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-control-gap);
+}
+.docs-hero .download-button:not(.primary) {
+  border-color: #ffffff38;
+  background: #ffffff12;
+  color: white;
+}
+.docs-hero .download-button:not(.primary):hover {
+  background: #ffffff20;
+  color: white;
+}
+.download-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: max-content;
+  max-width: 100%;
+  border: 1px solid #dedbe9;
+  border-radius: 10px;
+  background: white;
+  padding: 9px 13px;
+  color: #3f3856;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.download-button:hover {
+  border-color: #bd9fff;
+  background: #f7f3ff;
+  color: #5c32c9;
+}
+.download-button:focus-visible {
+  outline: 2px solid #7846f4;
+  outline-offset: 2px;
+}
+.download-button svg {
+  flex: none;
+  width: 15px;
+  height: 15px;
+}
+.download-button.primary {
+  border-color: #c7afff;
+  background: #c7afff;
+  color: #231a36;
+}
+.download-button.primary:hover {
+  border-color: #d6c4ff;
+  background: #d6c4ff;
+  color: #231a36;
+}
+.docs-card {
+  scroll-margin-top: 20px;
+}
+.docs-card .docs-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+.docs-section-head h2 {
+  margin-top: 3px;
+}
+.docs-card h2 {
+  margin: 0;
+  font-size: 23px;
+}
+.docs-card h2 svg {
+  color: var(--color-accent);
+}
+.docs-card p {
+  margin: 0 0 12px;
+  color: #555067;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.docs-card p:last-child {
+  margin-bottom: 0;
+}
+.docs-card a:not(.download-button):not(.download-chip) {
+  color: #6333dc;
+  font-weight: 650;
+  text-decoration: none;
+}
+.docs-card a:not(.download-button):not(.download-chip):hover {
+  text-decoration: underline;
+}
+.docs-card a svg {
+  display: inline;
+  width: 13px;
+  height: 13px;
+  margin-left: 2px;
+  vertical-align: -1px;
+}
+.docs-card code {
+  border-radius: 4px;
+  background: #f2effa;
+  padding: 2px 5px;
+  color: #4d358f;
+  font:
+    500 12px "IBM Plex Mono",
+    monospace;
+}
+.docs-card strong {
+  color: #2b2738;
+  font-weight: 800;
+}
+.license-grid h3,
+.audio-item h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 8px;
+  color: #2d2940;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+}
+.docs-list {
+  margin: 0 0 14px;
+  padding-inline-start: 22px;
+  color: #555067;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.docs-list li + li {
+  margin-top: 6px;
+}
+.docs-details {
+  margin-top: 14px;
+  border: 1px solid #eceaf3;
+  border-radius: var(--radius-control);
+  background: #faf9fd;
+}
+.docs-details > summary {
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 750;
+}
+.docs-details-body {
+  padding: 2px 14px 14px;
+}
+.docs-details-body h3 {
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+.docs-details-body .docs-list:last-child {
+  margin-bottom: 0;
+}
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 16px;
+  border: 1px solid #eceaf3;
+  border-radius: 14px;
+}
+.download-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.download-table th {
+  padding: 10px 14px;
+  background: #faf9fd;
+  color: #777486;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.download-table td {
+  padding: 10px 14px;
+  border-top: 1px solid #efedf6;
+  vertical-align: middle;
+}
+.download-table td:first-child {
+  color: #2d2940;
+  font-weight: 750;
+}
+.table-source {
+  color: #777486;
+  font-size: 12.5px;
+}
+.download-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 2px 4px 2px 0;
+  border: 1px solid #e3dfef;
+  border-radius: var(--radius-control);
+  background: #faf9fd;
+  padding: 5px 8px;
+  color: #4b3a83;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.download-chip:hover {
+  border-color: #c7afff;
+  background: #f2edff;
+  color: #4b24b5;
+}
+.download-chip:focus-visible {
+  outline: 2px solid #7846f4;
+  outline-offset: 2px;
+}
+.download-chip svg {
+  flex: none;
+  width: 13px;
+  height: 13px;
+}
+.docs-inline-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 14px !important;
+}
+.resource-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 4px;
+}
+.audio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.audio-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  border: 1px solid #eceaf3;
+  border-radius: 16px;
+  background: #faf9fd;
+  padding: 16px;
+}
+.audio-item-copy {
+  min-width: 0;
+}
+.audio-item h3 {
+  display: block;
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+.audio-item p {
+  margin: 0 0 6px;
+  color: #6a657c;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.audio-item a:not(.download-button) {
+  font-size: 12px;
+}
+.audio-item .download-button {
+  margin-top: auto;
+}
+.license-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-top: 10px;
+}
+.license-grid article {
+  border: 1px solid #eceaf3;
+  border-radius: 16px;
+  background: #faf9fd;
+  padding: 16px;
+}
+.license-grid h3 {
+  font-size: 14px;
+}
+.license-grid p {
+  margin: 0;
+  color: #5d5870;
+  font-size: 12.5px;
+  line-height: 1.65;
+}
+@media (max-width: 850px) {
+  .docs-hero {
+    padding: 32px;
+  }
+}
+@media (max-width: 620px) {
+  .docs-hero {
+    padding: 24px;
+  }
+  .docs-hero h1 {
+    letter-spacing: -1.4px;
+  }
+  .docs-card {
+    padding: 20px;
+  }
+  .audio-grid {
+    grid-template-columns: 1fr;
+  }
+  .download-button {
+    white-space: normal;
+  }
+}
+@media (max-width: 360px) {
+  .brand {
+    font-size: 17px;
+  }
+  .brand svg {
+    width: 21px;
+    height: 25px;
+  }
+  .nav-link {
+    padding: 8px;
+  }
+  .device {
+    padding: 8px;
+  }
+}

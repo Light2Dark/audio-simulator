@@ -1,0 +1,27 @@
+Audition environment recordings
+
+These recordings were released under CC0 1.0 on Freesound.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Flight — Airplane cabin ambience / atmosphere Airbus A330-300, FillSoko
+https://freesound.org/people/FillSoko/sounds/456092/
+
+Rain — Rain and Rain Drops (Binaural Audio), FreeToUseSounds
+https://freesound.org/people/FreeToUseSounds/sounds/393535/
+
+Office — Home Office Ambience, WKG-518 (layered office recordings)
+https://freesound.org/people/WKG-518/sounds/829313/
+
+Café — Cafe ambient sound.mp3, evsecrets
+https://freesound.org/people/evsecrets/sounds/332271/
+
+Train — inside train between two Stations.wav, worldfire
+https://freesound.org/people/worldfire/sounds/150875/
+
+Street — 130516 City street traffic quiet horns, NYC, TRP
+https://freesound.org/people/TRP/sounds/715664/
+
+Prepared from stereo HQ previews. Each loop uses 77 seconds starting at
+2 seconds with a 2-second equal-power tail-to-head crossfade. Gain targets
+-24 LUFS with a pre-encode peak cap of 0.79. MP3, 48 kHz, 160 kbps.
+At playback the app corrects measured post-encode levels to -24 LUFS before isolation.

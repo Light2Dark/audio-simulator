@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font: 500 14px var(--font-sans);
+}
+header,
+main {
+  width: min(1130px, 92%);
+  margin: auto;
+}
+header,
+.device,
+.header-actions,
+h2,
+button,
+.transport,
+.upload,
+.level,
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-control-gap);
+}
+header {
+  height: 100px;
+  gap: 20px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-control-gap);
+  margin-right: auto;
+  color: inherit;
+  font-size: 25px;
+  letter-spacing: -1.2px;
+  font-weight: 850;
+  text-decoration: none;
+}
+.brand svg {
+  color: var(--color-accent);
+  width: 33px;
+  height: 36px;
+  stroke-width: 3;
+}
+.header-actions {
+  gap: var(--spacing-control-gap);
+  min-width: 0;
+}
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #dedee6;
+  border-radius: 30px;
+  background: white;
+  padding: 10px 14px;
+  color: #4f4b61;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.nav-link:hover {
+  background: #f7f5fb;
+}
+.nav-link:focus-visible {
+  outline: 2px solid #7846f4;
+  outline-offset: 2px;
+}
+.nav-link svg {
+  width: 17px;
+  height: 17px;
+}
+button,
+select,
+input,
+.upload {
+  cursor: pointer;
+}
+button,
+select {
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  padding: 0;
+}
+button {
+  justify-content: center;
+}
+button:hover:not(:disabled),
+.upload:hover {
+  opacity: 0.8;
+}
+[hidden] {
+  display: none;
+}
+svg {
+  width: 20px;
+  height: 20px;
+}
+.device {
+  background: white;
+  border: 1px solid #dedee6;
+  padding: 12px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+}
+.device span,
+#info {
+  color: #777486;
+}
+select option {
+  color: #222;
+  background: white;
+  font-size: 16px;
+}
+section,
+dialog {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-panel);
+  padding: 30px;
+}
