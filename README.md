@@ -42,7 +42,7 @@ Open the URL printed in the terminal. Choose the headphones you’re wearing, se
 
 For the Chromium tests, run `npx playwright-core install chromium` once or set `CHROMIUM_PATH` to an installed Chromium executable.
 
-React and TypeScript manage the controls, Web Audio processes the signals, and Vite+ builds the site. The build has no server-side runtime. The [Pages workflow](.github/workflows/pages.yml) publishes each push to `main`. The build includes a static Sources route and uses the site’s base path for assets.
+React and TypeScript manage the controls, Web Audio processes the signals, and Vite+ builds the site. The build has no server-side runtime. The [Pages workflow](.github/workflows/pages.yml) publishes each push to `main`. The build prerenders the simulator and Sources routes with per-page metadata, then writes `robots.txt`, `sitemap.xml`, `llms.txt`, and `llms-full.txt`. It uses the site’s base path for assets.
 
 Python 3.15 and uv are only needed for the measurement pipeline. Run `uv sync --locked` to install its dependencies, `npm run filters` to regenerate the filter bank and catalog, and `npm run check:python` to verify them.
 

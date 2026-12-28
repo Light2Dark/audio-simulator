@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vp dev",
-    "build": "tsc --noEmit && vp build",
+    "build": "tsc --noEmit && vp build && node scripts/prerender.mjs",
     "preview": "vp preview",
     "check": "vp check && vp test run",
     "lint": "vp lint",

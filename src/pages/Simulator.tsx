@@ -27,6 +27,13 @@ export function Simulator({
       <SiteHeader route="simulator" onNavigate={onNavigate} controls={controls} />
       <main>
         <section className="hero">
+          <div className="hero-intro">
+            <h1>Headphone simulator</h1>
+            <p>
+              Compare headphone tuning, noise cancellation, and fit with lab measurements — right in
+              your browser.
+            </p>
+          </div>
           <HeadphoneControls {...controls} />
           <Wave
             waveform={playback.waveform}

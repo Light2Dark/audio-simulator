@@ -2,6 +2,7 @@ import { publicPath } from "../publicPath";
 import { DownloadButton } from "./sources/links";
 import type { Route } from "../router";
 import { SiteHeader } from "../components/SiteHeader";
+import { About } from "./sources/About";
 import { Methodology } from "./sources/Methodology";
 import { Tuning } from "./sources/Tuning";
 import { Isolation } from "./sources/Isolation";
@@ -32,6 +33,8 @@ export function Sources({ onNavigate }: { onNavigate: (route: Route) => void }) 
             </DownloadButton>
           </div>
         </section>
+
+        <About />
 
         <Methodology />
 

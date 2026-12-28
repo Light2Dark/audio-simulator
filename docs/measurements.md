@@ -4,7 +4,7 @@
 
 ## Architecture
 
-React controls dispatch configuration changes to the reducer in `src/simulation/config.ts`. The resolver selects available modes and filter keys. The playback hook owns the Web Audio graph for the lifetime of the mounted app. Changing config updates the existing graph, keeping the local track in sync. The engine accepts a filter lookup function so other sources can supply kernels through the same interface. The app has two lightweight client-side routes: the simulator at `/` and the Sources & methodology page at `/sources`. Headphone, demo music and EQ controls share the custom `SelectMenu` component.
+React controls dispatch configuration changes to the reducer in `src/simulation/config.ts`. The resolver selects available modes and filter keys. The playback hook owns the Web Audio graph for the lifetime of the mounted app. Changing config updates the existing graph, keeping the local track in sync. The engine accepts a filter lookup function so other sources can supply kernels through the same interface. The app has two routes: the simulator at `/` and the Sources & methodology page at `/sources`. The build prerenders both with `scripts/prerender.mjs` and `src/seo.ts`, then the client hydrates the app. Headphone, demo music and EQ controls share the custom `SelectMenu` component.
 
 Measurement files, credits and audio live under `public/downloads`, `public/music` and `public/scenes` so the Sources page can link to them directly in development and production builds.
 

@@ -1,25 +1,10 @@
-import { copyFile, mkdir } from "node:fs/promises";
-import { resolve } from "node:path";
 import { defineConfig } from "vite-plus";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   base: process.env.AUDITION_BASE_PATH ?? "/",
-  plugins: [
-    react(),
-    tailwindcss(),
-    {
-      name: "audition-static-routes",
-      apply: "build",
-      async writeBundle({ dir }) {
-        if (!dir) return;
-        const sources = resolve(dir, "sources");
-        await mkdir(sources, { recursive: true });
-        await copyFile(resolve(dir, "index.html"), resolve(sources, "index.html"));
-      },
-    },
-  ],
+  plugins: [react(), tailwindcss()],
   server: {
     allowedHosts: [".ts.net"],
   },

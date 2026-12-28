@@ -158,6 +158,25 @@
   font-size: 14px;
   line-height: 1.65;
 }
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.faq-item + .faq-item {
+  border-top: 1px solid #efedf6;
+  padding-top: 14px;
+}
+.faq-item h3 {
+  margin: 0 0 6px;
+  color: #2d2940;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+}
+.faq-item p {
+  margin: 0;
+}
 .docs-list li + li {
   margin-top: 6px;
 }
