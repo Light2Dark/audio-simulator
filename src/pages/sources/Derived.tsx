@@ -1,3 +1,4 @@
+import { publicPath } from "../../publicPath";
 import { DownloadButton, ResourceLink } from "./links";
 
 export function Derived() {
@@ -11,13 +12,13 @@ export function Derived() {
         manifest lists the measurement files and where they came from.
       </p>
       <div className="resource-row">
-        <DownloadButton href="/filters.bin" filename="filters.bin" primary>
+        <DownloadButton href={publicPath("/filters.bin")} filename="filters.bin" primary>
           Filter bank (filters.bin)
         </DownloadButton>
         <ResourceLink
           label="Source manifest (CSV)"
           filename="sources.csv"
-          href="/downloads/sources.csv"
+          href={publicPath("/downloads/sources.csv")}
         />
       </div>
       <details className="docs-details">

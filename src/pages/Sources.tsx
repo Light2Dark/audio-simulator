@@ -1,3 +1,4 @@
+import { publicPath } from "../publicPath";
 import { DownloadButton } from "./sources/links";
 import type { Route } from "../router";
 import { SiteHeader } from "../components/SiteHeader";
@@ -19,10 +20,14 @@ export function Sources({ onNavigate }: { onNavigate: (route: Route) => void }) 
             <h1>Sources &amp; methodology</h1>
           </div>
           <div className="docs-actions">
-            <DownloadButton href="/downloads/sources.csv" filename="sources.csv" primary>
+            <DownloadButton
+              href={publicPath("/downloads/sources.csv")}
+              filename="sources.csv"
+              primary
+            >
               Source manifest
             </DownloadButton>
-            <DownloadButton href="/filters.bin" filename="filters.bin">
+            <DownloadButton href={publicPath("/filters.bin")} filename="filters.bin">
               Compiled filters
             </DownloadButton>
           </div>

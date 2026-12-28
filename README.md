@@ -4,6 +4,8 @@
 
 **Compare headphone tuning and noise control in your browser.**
 
+[Open Audition](https://light2dark.github.io/audio-simulator/)
+
 Hear how cabin rumble, rain, or café noise changes when you switch headphone models or ANC modes. Play a demo track or open your own audio, then try an EQ preset or adjust all ten bands. Audio processing runs on your device, and local files stay in your browser.
 
 ![Audition showing AirPods Max with ANC on, a live waveform, environment controls, and the ten-band equalizer](docs/assets/simulator.png)
@@ -40,7 +42,7 @@ Open the URL printed in the terminal. Choose the headphones you’re wearing, se
 
 For the Chromium tests, run `npx playwright-core install chromium` once or set `CHROMIUM_PATH` to an installed Chromium executable.
 
-React and TypeScript manage the controls, Web Audio processes the signals, and Vite+ builds the site. The build has no server-side runtime. If you host it, use HTTPS for the AudioWorklet limiter and configure the host to serve the app at `/sources` as well as `/`.
+React and TypeScript manage the controls, Web Audio processes the signals, and Vite+ builds the site. The build has no server-side runtime. The [Pages workflow](.github/workflows/pages.yml) publishes each push to `main`. The build includes a static Sources route and uses the site’s base path for assets.
 
 Python 3.15 and uv are only needed for the measurement pipeline. Run `uv sync --locked` to install its dependencies, `npm run filters` to regenerate the filter bank and catalog, and `npm run check:python` to verify them.
 

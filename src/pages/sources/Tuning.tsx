@@ -1,3 +1,4 @@
+import { publicPath } from "../../publicPath";
 import { Download, ExternalLink } from "lucide-react";
 import { tuningDownloads } from "../../content/sources";
 import { ResourceLink } from "./links";
@@ -11,12 +12,12 @@ export function Tuning() {
           <ResourceLink
             label="AutoEq license"
             filename="AutoEq-LICENSE.txt"
-            href="/downloads/tuning/AutoEq-LICENSE.txt"
+            href={publicPath("/downloads/tuning/AutoEq-LICENSE.txt")}
           />
           <ResourceLink
             label="Source manifest"
             filename="sources.csv"
-            href="/downloads/sources.csv"
+            href={publicPath("/downloads/sources.csv")}
           />
         </div>
       </div>

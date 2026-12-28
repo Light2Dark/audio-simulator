@@ -1,3 +1,4 @@
+import { publicPath } from "../publicPath";
 import catalog from "./catalog.json";
 export function hasKey<T extends object>(
   object: T,
@@ -12,12 +13,12 @@ export type Device = keyof typeof playbackDevices | "unknown";
 export const modes = { bare: "Bare ears", off: "ANC off", anc: "ANC on", aware: "Transparency" };
 export type Mode = keyof typeof modes;
 export const scenes = {
-  Flight: "/scenes/flight.mp3",
-  Rain: "/scenes/rain.mp3",
-  Office: "/scenes/office.mp3",
-  Café: "/scenes/cafe.mp3",
-  Train: "/scenes/train.mp3",
-  Street: "/scenes/street.mp3",
+  Flight: publicPath("/scenes/flight.mp3"),
+  Rain: publicPath("/scenes/rain.mp3"),
+  Office: publicPath("/scenes/office.mp3"),
+  Café: publicPath("/scenes/cafe.mp3"),
+  Train: publicPath("/scenes/train.mp3"),
+  Street: publicPath("/scenes/street.mp3"),
 };
 export type Scene = keyof typeof scenes;
 export const fits = ["median", "1", "2", "3", "4", "5"] as const;

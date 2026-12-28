@@ -1,3 +1,4 @@
+import { publicPath } from "../../publicPath";
 import { useRef } from "react";
 import { CircleHelp, X } from "lucide-react";
 export function About() {
@@ -19,8 +20,8 @@ export function About() {
         <p>
           Choose the headphones you’re wearing, then select a model to simulate. You can switch
           models while listening. Select Test noise or load a local audio file to mix in playback.
-          Files stay on your device. The <a href="/music/credits.txt">demo music</a> is sourced from
-          CC0 recordings.
+          Files stay on your device. The <a href={publicPath("/music/credits.txt")}>demo music</a>{" "}
+          is sourced from CC0 recordings.
         </p>
         <p>
           The live traces compare the environment across modes and playback before and after EQ. For
@@ -33,11 +34,11 @@ export function About() {
           approximate tonal comparisons.
         </p>
         <p>
-          The six scenes use <a href="/scenes/credits.txt">CC0 stereo recordings</a> from Freesound.
-          Headphones with measured isolation use filters estimated from the median of five fits,
-          with separate left and right filters averaged over 72 directions against four open-ear
-          references. Bare ears bypasses isolation. Modes affect the scene only. Models marked
-          Isolation only pass playback through without headphone tuning.
+          The six scenes use <a href={publicPath("/scenes/credits.txt")}>CC0 stereo recordings</a>{" "}
+          from Freesound. Headphones with measured isolation use filters estimated from the median
+          of five fits, with separate left and right filters averaged over 72 directions against
+          four open-ear references. Bare ears bypasses isolation. Modes affect the scene only.
+          Models marked Isolation only pass playback through without headphone tuning.
         </p>
         <p>
           Adapted from

@@ -31,7 +31,7 @@ export function SiteHeader({
     <header>
       <a
         className="brand"
-        href="/"
+        href={pathForRoute("simulator")}
         aria-label="Audition home"
         onClick={(event) => navigate(event, "simulator")}
       >

@@ -1,3 +1,4 @@
+import { publicPath } from "../publicPath";
 import { demoTracks } from "../audio/demoTracks";
 import catalog from "../simulation/catalog.json";
 import { hasKey, models, modes, scenes, type Model, type Scene } from "../simulation/config";
@@ -63,7 +64,7 @@ export const tuningDownloads: readonly TuningDownload[] = catalog.tuningFiles.ma
     ),
     label: file,
     filename: fileName(file),
-    href: `/downloads/tuning/${encodePath(file)}`,
+    href: publicPath(`/downloads/tuning/${encodePath(file)}`),
   };
 });
 
@@ -78,7 +79,7 @@ export const isolationRows: readonly IsolationRow[] = sortedModels.flatMap((id) 
       downloads: files.map(([mode, filename]) => ({
         label: modeName(mode),
         filename,
-        href: `/downloads/isolation/${encodeURIComponent(filename)}`,
+        href: publicPath(`/downloads/isolation/${encodeURIComponent(filename)}`),
       })),
     },
   ];

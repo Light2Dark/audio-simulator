@@ -1,3 +1,4 @@
+import { publicPath } from "../../publicPath";
 import { ExternalLink } from "lucide-react";
 import { sceneDownloads } from "../../content/sources";
 import { DownloadButton, ResourceLink } from "./links";
@@ -7,7 +8,11 @@ export function Environments() {
     <section className="docs-card" id="environments">
       <div className="docs-section-head">
         <h2>Environment audio</h2>
-        <ResourceLink label="Scene credits" filename="credits.txt" href="/scenes/credits.txt" />
+        <ResourceLink
+          label="Scene credits"
+          filename="credits.txt"
+          href={publicPath("/scenes/credits.txt")}
+        />
       </div>
       <p>Download the six stereo environment loops or find the original recordings on Freesound.</p>
       <div className="audio-grid">

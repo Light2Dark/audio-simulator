@@ -1,9 +1,10 @@
+import { publicPath } from "../publicPath";
 import { atAudioTime } from "./schedule";
 import catalog from "../simulation/catalog.json";
 import type { FilterKey } from "../simulation/config";
 
 export async function loadFilters(signal: AbortSignal = new AbortController().signal) {
-  const response = await fetch("/filters.bin", { signal });
+  const response = await fetch(publicPath("/filters.bin"), { signal });
   if (!response.ok) throw Error("Filter download failed");
   const bank = new Float32Array(await response.arrayBuffer());
   const { monoCount, taps, sampleRate, indices } = catalog;

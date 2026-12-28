@@ -24,4 +24,6 @@ it("routes the simulator and documentation paths", () => {
   expect(routeFromPath("/")).toBe("simulator");
   expect(routeFromPath("/sources")).toBe("sources");
   expect(routeFromPath("/sources/")).toBe("sources");
+  expect(routeFromPath("/audio-simulator/", "/audio-simulator/")).toBe("simulator");
+  expect(routeFromPath("/audio-simulator/sources/", "/audio-simulator/")).toBe("sources");
 });

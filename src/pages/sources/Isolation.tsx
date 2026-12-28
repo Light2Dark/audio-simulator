@@ -1,3 +1,4 @@
+import { publicPath } from "../../publicPath";
 import { Download, ExternalLink } from "lucide-react";
 import { models } from "../../simulation/config";
 import { isolationRows, type DownloadLink } from "../../content/sources";
@@ -6,32 +7,32 @@ const datasetResources: readonly DownloadLink[] = [
   {
     label: "Dataset documentation (PDF)",
     filename: "HP_DATASET_Doc.pdf",
-    href: "/downloads/isolation/HP_DATASET_Doc.pdf",
+    href: publicPath("/downloads/isolation/HP_DATASET_Doc.pdf"),
   },
   {
     label: "Dataset overview (XLSX)",
     filename: "HP_DATASET_OVERVIEW.xlsx",
-    href: "/downloads/isolation/HP_DATASET_OVERVIEW.xlsx",
+    href: publicPath("/downloads/isolation/HP_DATASET_OVERVIEW.xlsx"),
   },
   {
     label: "Open-ear reference sessions (ZIP)",
     filename: "KEMAR_HRTF_no_headphone.zip",
-    href: "/downloads/isolation/KEMAR_HRTF_no_headphone.zip",
+    href: publicPath("/downloads/isolation/KEMAR_HRTF_no_headphone.zip"),
   },
   {
     label: "Placement power spectra (NPZ)",
     filename: "stereo-placements.npz",
-    href: "/downloads/isolation/stereo-placements.npz",
+    href: publicPath("/downloads/isolation/stereo-placements.npz"),
   },
   {
     label: "Resource catalog (JSON)",
     filename: "catalog.json",
-    href: "/downloads/isolation/catalog.json",
+    href: publicPath("/downloads/isolation/catalog.json"),
   },
   {
     label: "Archive contents (JSON)",
     filename: "archive-contents.json",
-    href: "/downloads/isolation/archive-contents.json",
+    href: publicPath("/downloads/isolation/archive-contents.json"),
   },
 ];
 
